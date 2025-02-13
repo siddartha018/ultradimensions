@@ -1,5 +1,6 @@
 import React from 'react';
 import { Facebook, Twitter, Youtube, Instagram, Linkedin, ArrowRight } from 'lucide-react';
+import Image from 'next/image';
 
 const Footer = () => {
   return (
@@ -79,7 +80,14 @@ const Footer = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
             {/* Logo and copyright */}
             <div className="flex items-center space-x-4">
-              <img src="/api/placeholder/120/40" alt="UD Group Logo" className="h-8" />
+              <div className="relative h-8 w-[120px]">
+                <Image
+                  src="/api/placeholder/120/40"
+                  alt="UD Group Logo"
+                  fill
+                  className="object-contain"
+                />
+              </div>
               <div className="text-sm text-gray-400">
                 © 2024 ULTRA DIMENSIONS.<br />
                 All Rights Reserved.

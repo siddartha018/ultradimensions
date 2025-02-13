@@ -1,5 +1,6 @@
 "use client"
 import React, { useEffect, useState } from 'react';
+import Image from 'next/image';
 
 const Gallery = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -18,7 +19,7 @@ const Gallery = () => {
     }, 3000);
 
     return () => clearInterval(timer);
-  }, []);
+  });
 
   return (
     <div className="w-full max-w-6xl mx-auto px-4 py-8">
@@ -37,10 +38,11 @@ const Gallery = () => {
               key={index} 
               className="relative w-full h-full flex-shrink-0"
             >
-              <img
+              <Image
                 src={image}
                 alt={`Gallery image ${index + 1}`}
-                className="w-full h-full object-cover"
+                fill
+                className="object-cover"
               />
             </div>
           ))}

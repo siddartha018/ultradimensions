@@ -29,7 +29,7 @@ export default function HeroSection() {
                 Innovation Above All
               </h1>
               <p className="text-xl md:text-2xl text-white/90 leading-relaxed"> {/* Improved typography */}
-                Explore next-generation air dominance solutions. We are committed to pushing the boundaries of what's possible, delivering cutting-edge technologies that redefine the future of aerospace.
+                Explore next-generation air dominance solutions. We are committed to pushing the boundaries of what is possible, delivering cutting-edge technologies that redefine the future of aerospace.
               </p>
               <button className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 md:py-6 text-lg rounded-lg transition duration-300 ease-in-out flex items-center"> {/* Improved button styling and responsiveness */}
                 Learn More

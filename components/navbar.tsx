@@ -2,6 +2,7 @@
 import React, { useState } from 'react';
 import { ChevronDown, Search, Globe, Menu } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -32,7 +33,13 @@ const Navbar = () => {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link href="/" className="flex-shrink-0 flex items-center">
-            <img src="https://www.ultradimensions.com/wp-content/uploads/2020/12/unnamed-1.png" alt="UD Group Logo" className="h-10 mr-2" />
+            <Image 
+              src="https://www.ultradimensions.com/wp-content/uploads/2020/12/unnamed-1.png" 
+              alt="UD Group Logo" 
+              width={40}
+              height={40}
+              className="h-10 mr-2" 
+            />
             <div className="text-gray-800 font-extrabold text-2xl tracking-tight">
               UD Group
             </div>

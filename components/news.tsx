@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 
 const LatestNews = () => {
   const news = [
@@ -46,10 +47,11 @@ const LatestNews = () => {
             <a href={item.link} className="block">
               {/* Image */}
               <div className="relative aspect-[4/3] overflow-hidden mb-4">
-                <img
+                <Image
                   src={item.image}
                   alt={item.title}
-                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  fill
+                  className="object-cover transition-transform duration-300 group-hover:scale-105"
                 />
               </div>
               
