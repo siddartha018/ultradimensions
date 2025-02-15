@@ -10,37 +10,37 @@ const VentureList = () => {
     {
       name: "MODERNIZATION OF AIRCRAFT SPARES",
       description: "Specializing in the modernization and upgrade of aircraft spare parts and components to meet current aviation standards and requirements.",
-      image: "/ventures/aircraft.jpg"
+      image: "/cp1.png"
     },
     {
       name: "MANUFACTURING AND FABRICATION", 
       description: "State-of-the-art manufacturing and fabrication facilities for precision engineering components and structures.",
-      image: "/ventures/manufacturing.jpg"
+      image: "/v2.png"
     },
     {
       name: "ELECTRONIC WARFARE",
       description: "Development and implementation of advanced electronic warfare systems and solutions for defense applications.",
-      image: "/ventures/electronic.jpg"
+      image: "/v3.png"
     },
     {
       name: "RADAR",
       description: "Design, development, and maintenance of radar systems for military and civilian applications.",
-      image: "/ventures/radar.jpg"
+      image: "/v4.png"
     },
     {
       name: "MATERIAL HANDLING",
       description: "Comprehensive material handling solutions including equipment supply, installation, and maintenance services.",
-      image: "/ventures/material.jpg"
+      image: "/v5.png"
     },
     {
       name: "MARINE",
       description: "Marine engineering services and solutions for naval and commercial maritime applications.",
-      image: "/ventures/marine.jpg"
+      image: "/v6.png"
     },
     {
       name: "NAVAL ELECTRONIC SYSTEM",
       description: "Specialized electronic systems and solutions designed specifically for naval applications and maritime operations.",
-      image: "/ventures/naval.jpg"
+      image: "/v7.png"
     }
   ];
 

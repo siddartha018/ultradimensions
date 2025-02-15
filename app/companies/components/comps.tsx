@@ -11,61 +11,61 @@ const Companies = () => {
     { 
       name: "ULTRA WASHTEX PVT LTD", 
       description: "Textile manufacturing and processing",
-      image: "/companies/washtex.jpg",
+      image: "/comp1.png",
       route: "/companies/washtex"
     },
     { 
       name: "SHRAVANA POWER PROJECTS", 
       description: "Power generation and distribution",
-      image: "/companies/shravana.jpg", 
+      image: "/comp2.png", 
       route: "/companies/shravana"
     },
     { 
       name: "VANDANA MALLS AND SCREENS", 
       description: "Retail and entertainment",
-      image: "/companies/vandana-malls.jpg",
+      image: "/comp3.png",
       route: "/companies/vandana-malls"
     },
     { 
       name: "SUHAS MOVIE CUBES PVT LTD", 
       description: "Entertainment and cinema",
-      image: "/companies/suhas.jpg",
+      image: "/comp4.png",
       route: "/companies/suhas"
     },
     { 
       name: "ULTRA AVENUES PVT LTD", 
       description: "Real estate development",
-      image: "/companies/avenues.jpg",
+      image: "/comp5.png",
       route: "/companies/avenues"
     },
     { 
       name: "VANDANA AUTOMOBILES PVT LTD", 
       description: "Automotive sales and service",
-      image: "/companies/vandana-auto.jpg",
+      image: "/comp6.png",
       route: "/companies/vandana-auto"
     },
     { 
       name: "ULTRA AGRO FARMS PVT LTD", 
       description: "Agricultural production",
-      image: "/companies/agro.jpg",
+      image: "/comp7.png",
       route: "/companies/agro"
     },
     { 
       name: "ULTRA RATITE FARM INDUSTRY", 
       description: "Specialized farming",
-      image: "/companies/ratite.jpg",
+      image: "/comp8.png",
       route: "/companies/ratite"
     },
     { 
       name: "MAGUVA – THE BOUTIQUE", 
       description: "Fashion retail",
-      image: "/companies/maguva.jpg",
+      image: "/comp9.png",
       route: "/companies/maguva"
     },
     { 
       name: "ULTRA BLOO", 
       description: "Innovation and technology",
-      image: "/companies/bloo.jpg",
+      image: "/comp1.png",
       route: "/companies/bloo"
     }
   ];

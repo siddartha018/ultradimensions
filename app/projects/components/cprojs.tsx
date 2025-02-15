@@ -11,105 +11,105 @@ const CProjects = () => {
     {
       name: "Automated Storage Retrieval System",
       description: "Automated Storage Retrieval System of Cable Drums at ND(V)",
-      image: "/projects/asrs.jpg",
+      image: "/cp1.png",
       year: "2016-2017",
       status: "Completed"
     },
     {
       name: "Laser Metal Cutting Machine", 
       description: "Successfully executed the supply, testing and commissioning of advanced Laser metal cutting machine project at Naval Dockyard(Vizag). A laser cutting machine is often used in industrial engineering for precision cutting of components for structural and piping applications and flat metal sheets.",
-      image: "/projects/laser.jpg",
+      image: "/cp2.png",
       year: "2017-2018",
       status: "Completed"
     },
     {
       name: "Industrial Boiler Piping",
       description: "Complete design, supply, fabrication & installation, testing and successful commissioning of Steam and Condensate lines of length 2.10 Kms for a 110 TPH Boiler at the Machine Testing Center, Visakhapatnam.",
-      image: "/projects/boiler.jpg",
+      image: "/cp3.png",
       year: "2018-2019", 
       status: "Completed"
     },
     {
       name: "SG Washing System",
       description: "Installation of SG Washing System",
-      image: "/projects/washing.jpg",
+      image: "/cp4.png",
       year: "2020",
       status: "Completed"
     },
     {
       name: "Ship Based Control System",
       description: "Successfully completed the setting up of 'Technical Infrastructure for Testing of Ship Based Control System' as part of Shop floor modernisation at INS Eksila.",
-      image: "/projects/control.jpg",
+      image: "/cp5.png",
       year: "2019",
       status: "Completed"
     },
     {
       name: "Flag Bridge Modification",
       description: "Erection by fabrication of New flag bridge structure replacing Old flag bridge along with Air conditioning, Communication systems and Deck flooring for INS Jalashwa(L41) & INS Rana(D52) at ND(V).",
-      image: "/projects/bridge.jpg",
+      image: "/cp6.png",
       year: "2017",
       status: "Completed"
     },
     {
       name: "T-90 Battle Tank Facility",
       description: "Successfully executed the Maintenance Facility for T-90 Battle tanks at Hyderabad.",
-      image: "/projects/tank.jpg",
+      image: "/cp7.png",
       year: "2018",
       status: "Completed"
     },
     {
       name: "Soil Bio-Technology Centers",
       description: "Provision of Soil Bio-Technology (SBT) centres at Visakhapatnam, Aravunkadu (Tamilnadu), Jaisalmer (Rajasthan), Chiloda (Gujarat), Airforce Command Hospital (Bengaluru)",
-      image: "/projects/sbt.jpg",
+      image: "/cp8.png",
       year: "2011",
       status: "Completed"
     },
     {
       name: "Thermal Spraying Technology",
       description: "Reclamation of rotating parts and sub-assemblies Through thermal Spraying Technology",
-      image: "/projects/thermal.jpg",
+      image: "/cp9.png",
       year: "2019",
       status: "Completed"
     },
     {
       name: "Dock Blocks",
       description: "In-house design, fabrication and supply of MS dock blocks with a load bearing of 500 KSC.",
-      image: "/projects/blocks.jpg",
+      image: "/cp10.png",
       year: "2020",
       status: "Completed"
     },
     {
       name: "Matsya Dock Caisson Gate",
       description: "Successfully completed major repair/refit of Matsya Dock Caisson Gate within a span of 120 days, during the high time of 1st wave of pandemic.",
-      image: "/projects/gate.jpg",
+      image: "/cp11.png",
       year: "2020",
       status: "Completed"
     },
     {
       name: "Surya Dock Caisson Gate",
       description: "The inclination of the gate was carried out as per the approved procedure of IRS & Indian Navy. Caisson gate was finally positioned as required in Dry Dock.",
-      image: "/projects/surya.jpg",
+      image: "/cp12.png",
       year: "2019",
       status: "Completed"
     },
     {
       name: "NAD Accommodation",
       description: "Construction of 45 quarters for Officers, JCOs and other ranks including BT roads, overhead tank, water supply, electrification and playground at NAD, Bheemunipatnam",
-      image: "/projects/nad.jpg",
+      image: "/cp13.png",
       year: "2018",
       status: "Completed"
     },
     {
       name: "Capital and Maintenance Dredging",
       description: "Successfully completed dredging of over 14 lakh cubic meters within 3 years including design and fabrication of 02 Barge mounted Grab Dredgers",
-      image: "/projects/dredging.jpg",
+      image: "/cp14.png",
       year: "2019",
       status: "Completed"
     },
     {
       name: "Fuel Complex Automation",
       description: "Supply, Installation, Testing and Commissioning of Revitalization/Automation of Fuel Complex at Naval Dockyard, Visakhapatnam",
-      image: "/projects/fuel.jpg",
+      image: "/cp15.png",
       year: "2020",
       status: "Completed"
     }
