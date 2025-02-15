@@ -1,30 +1,57 @@
+"use client"
+
 import React from 'react';
 import Image from 'next/image';
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel"
+import Autoplay from "embla-carousel-autoplay"
 
 const LatestNews = () => {
   const news = [
     {
-      date: 'JAN 28, 2025',
-      type: 'STORY',
-      title: 'Fourth Quarter 2024 Recap',
-      image: '/api/placeholder/800/500',
-      link: '#'
+      name: "Modernization of Naval Aircraft Yards Kochi",
+      description: "Modernization of NAY Kochi including repair facilities with state of Art automated machineries and Composite repair bays. The NAYs undertake servicing/repairs of Naval Aircraft, Aero Engines, Rotables and Test Equipment.",
+      image: "/op1.png",
+      year: "2023-2024",
+      status: "Ongoing"
     },
     {
-      date: 'JAN 15, 2025',
-      type: 'STORY',
-      title: 'The Power of Digital Twins',
-      image: '/api/placeholder/800/500',
-      link: '#'
+      name: "Modernization of Naval Aircraft Yards Goa", 
+      description: "Modernization of NAY Goa including repair facilities with state of Art automated machineries and Composite repair bays. The NAYs undertake servicing/repairs of Naval Aircraft, Aero Engines, Rotables and Test Equipment.",
+      image: "/op2.png",
+      year: "2023-2024",
+      status: "Ongoing"
     },
     {
-      date: 'JAN 06, 2025',
-      type: 'STORY',
-      title: 'Lockheed Martin CEO Reinforces F-35 Role in 21st Century Security',
-      image: '/api/placeholder/800/500',
-      link: '#'
+      name: "High Pressure Hydraulic Filter",
+      description: "High pressure hydraulic filter element for AN-32 Aircraft of Indian Air Force",
+      image: "/op3.png", 
+      year: "2023-2024",
+      status: "Ongoing"
+    },
+    {
+      name: "Capital Dredging Works",
+      description: "Successfully completed over Twenty Eight Lakh Cub Mtrs of Capital/Maintenance dredging in Indian Navy waters at Ship Building Centre, Visakhapatnam to meet critical MOD Strategic project requirements.",
+      image: "/op4.png",
+      year: "2023-2024", 
+      status: "Ongoing"
+    },
+    {
+      name: "Design & Fabrication of Marine Dry-dock Gates",
+      description: "Rs.117 Crore contract to fabricate, assemble, test & commission 09 Nos Dry-dock Gates to replace floating caisson gates, sliding caisson gates and miter Gates for various Dry-docks of Naval dockyard Mumbai.",
+      image: "/op5.png",
+      year: "2023-2024",
+      status: "Ongoing"
+    },
+    {
+      name: "Pipe Fabrication & Fitment",
+      description: "Experience under the Belt - Pipe fabrication & fitment works",
+      image: "/op6.png",
+      year: "2023-2024",
+      status: "Ongoing"
     }
   ];
+
+  const plugin = Autoplay({ delay: 4000, stopOnInteraction: false })
 
   return (
     <section className="w-screen py-12">
@@ -32,8 +59,8 @@ const LatestNews = () => {
       <div className="max-w-screen-2xl mx-auto px-4">
         <div className="flex justify-between items-center mb-8">
           <div className="flex items-center gap-2">
-            <span className="text-gray-600">[05]</span>
-            <h2 className="text-xl font-medium">LATEST NEWS</h2>
+            <span className="text-gray-600">[03]</span>
+            <h2 className="text-l font-medium">ONGOING PROJECTS</h2>
             <div className="w-8 h-0.5 bg-black ml-2"></div>
           </div>
           <a href="#" className="text-sm hover:underline">
@@ -41,40 +68,52 @@ const LatestNews = () => {
           </a>
         </div>
 
-        {/* News Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {news.map((item, index) => (
-            <article key={index} className="group">
-              <a href={item.link} className="block">
-                {/* Image */}
-                <div className="relative aspect-[4/3] overflow-hidden mb-4">
-                  <Image
-                    src={item.image}
-                    alt={item.title}
-                    fill
-                    className="object-cover transition-transform duration-300 group-hover:scale-105"
-                  />
-                </div>
-                
-                {/* Content */}
-                <div className="space-y-2">
-                  <div className="flex gap-4 text-sm">
-                    <span className="text-gray-600">{item.date}</span>
-                    <span className="text-blue-600">{item.type}</span>
-                  </div>
-                  <h3 className="text-xl font-medium group-hover:underline">
-                    {item.title}
-                  </h3>
-                  <div className="pt-2">
-                    <span className="text-sm font-medium hover:underline">
-                      READ MORE
-                    </span>
-                  </div>
-                </div>
-              </a>
-            </article>
-          ))}
-        </div>
+        {/* News Carousel */}
+        <Carousel
+          className="w-full"
+          plugins={[plugin]}
+        >
+          <CarouselContent>
+            {news.map((item, index) => (
+              <CarouselItem key={index} className="md:basis-1/3">
+                <article className="group px-2">
+                  <a href="#" className="block">
+                    {/* Image */}
+                    <div className="relative aspect-[4/3] overflow-hidden mb-4">
+                      <Image
+                        src={item.image}
+                        alt={item.name}
+                        fill
+                        className="object-cover transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </div>
+                    
+                    {/* Content */}
+                    <div className="space-y-2">
+                      <div className="flex gap-4 text-sm">
+                        <span className="text-gray-600">{item.year}</span>
+                        <span className="text-blue-600">{item.status}</span>
+                      </div>
+                      <h3 className="text-xl font-medium group-hover:underline line-clamp-2">
+                        {item.name}
+                      </h3>
+                      <p className="text-gray-600 line-clamp-3">
+                        {item.description}
+                      </p>
+                      <div className="pt-2">
+                        <span className="text-sm font-medium hover:underline">
+                          READ MORE
+                        </span>
+                      </div>
+                    </div>
+                  </a>
+                </article>
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+          <CarouselPrevious className="left-4 size-10 rounded-full border-2 bg-white text-black" />
+          <CarouselNext className="right-4 size-10 rounded-full border-2 bg-white text-black" />
+        </Carousel>
       </div>
     </section>
   );

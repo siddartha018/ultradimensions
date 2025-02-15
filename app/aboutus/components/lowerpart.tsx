@@ -41,7 +41,7 @@ const LowerPart = () => {
           variants={itemVariants}
         >
           <Image
-            src="/achievements.jpg"
+            src="/ab3.png"
             alt="Our Achievements"
             fill
             className="object-cover"

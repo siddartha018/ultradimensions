@@ -8,7 +8,7 @@ const montserrat = Montserrat({ subsets: ['latin'] });
 
 const Footer = () => {
   return (
-    <footer className={`w-screen bg-black text-white ${montserrat.className}`}>
+    <footer className={`w-screen bg-white text-black ${montserrat.className}`}>
       <div className="max-w-7xl mx-auto px-6 py-12">
         {/* Main footer content */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
@@ -16,7 +16,7 @@ const Footer = () => {
           <div className="col-span-12 grid grid-cols-1 md:grid-cols-4 gap-8">
             {/* HELPFUL LINKS text */}
             <div className="col-span-4 mb-6 group">
-              <h2 className="text-3xl font-bold tracking-wider text-white transition-transform duration-300 group-hover:translate-x-2 text-center">
+              <h2 className="text-3xl font-bold tracking-wider text-black transition-transform duration-300 group-hover:translate-x-2 text-center">
                 HELPFUL LINKS
               </h2>
               <div className="w-12 h-1 bg-white mt-2 transition-all duration-300 group-hover:w-24 mx-auto"></div>
@@ -28,7 +28,7 @@ const Footer = () => {
                 <h3 className="font-semibold text-lg">
                   {column.title}
                 </h3>
-                <ul className="space-y-2 text-gray-300">
+                <ul className="space-y-2 text-gray-700">
                   {column.links.map((link, linkIndex) => (
                     <li key={linkIndex} className="transform transition-all duration-300 hover:-translate-y-1">
                       <Link
@@ -61,19 +61,19 @@ const Footer = () => {
                   priority
                 />
               </div>
-              <div className="text-sm text-gray-300">
+              <div className="text-sm text-gray-700">
                 © {new Date().getFullYear()} ULTRA DIMENSIONS.<br />
                 All Rights Reserved.
               </div>
             </div>
 
             {/* Legal links */}
-            <div className="flex flex-wrap justify-center gap-6 text-sm text-gray-300">
+            <div className="flex flex-wrap justify-center gap-6 text-sm text-gray-700">
               {['Privacy Policy', 'Terms of Use', 'Cookie Policy'].map((text, index) => (
                 <Link
                   key={index} 
                   href="#" 
-                  className="relative overflow-hidden group hover:text-white transition-colors"
+                  className="relative overflow-hidden group hover:text-gray-600 transition-colors"
                 >
                   {text}
                   <span className="absolute bottom-0 left-0 w-full h-0.5 bg-white transform scale-x-0 transition-transform duration-300 group-hover:scale-x-100"></span>

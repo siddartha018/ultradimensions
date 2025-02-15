@@ -79,7 +79,7 @@ const CmdMessage = () => {
           variants={itemVariants}
         >
           <Image
-            src="/cmd.jpg"
+            src="/ab2.png"
             alt="Chairman and Managing Director"
             fill
             className="object-cover"

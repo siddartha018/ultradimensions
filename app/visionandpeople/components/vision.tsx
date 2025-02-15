@@ -51,7 +51,7 @@ const Vision = () => {
           {/* Right Image */}
           <div className="relative h-[600px] rounded-2xl overflow-hidden shadow-2xl">
             <Image
-              src="/cmd.jpg"
+              src="/chairman.png"
               alt="Chairman"
               fill
               className="object-cover"

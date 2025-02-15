@@ -4,44 +4,58 @@ import { MoveRight } from "lucide-react"
 import Image from "next/image"
 import Link from "next/link"
 
-
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel"
 import Autoplay from "embla-carousel-autoplay"
 
 const slides = [
   {
-    image: "",
-    title: "Next-Generation Simulation & Training",
-    link: "Explore mission readiness solutions for the future",
+    image: "/p1.png",
+    title: "Naval Ship Building",
+    description: "Ultra Dimensions has developed competence in the area of design, manufacture, outfitting, installation, test and trial of systems onboard new construction submarines. For the past 18 years we are associated with work related to fabrication, pipe design, development and fabrication as per the 2D/3D drawings for installation onboard underwater vessels.",
+    link: "READ MORE",
     href: "#",
   },
   {
-    image: "/placeholder.svg?height=600&width=800",
-    title: "Advanced Defense Technologies", 
-    link: "Discover cutting-edge defense solutions",
+    image: "/p2.png",
+    title: "Naval Repairs & Upgrades", 
+    description: "We have successfully executed project related to retrofitting onboard ships and submarines. We have executed major retrofitting of fuel systems, hydraulic systems, seawater systems and firemain system onboard INS Jalashwa along with refurbishment of various types of valves.",
+    link: "READ MORE",
     href: "#",
   },
   {
-    image: "/placeholder.svg?height=600&width=800",
-    title: "Military Training Systems",
-    link: "Learn about our training capabilities",
+    image: "/p3.png",
+    title: "Naval Electronic Systems",
+    description: "Naval Electronic Systems are a vital part of Ships & Submarines in Defence Sector. As majority of the Electronic Systems used to be imported, we have started focusing on developing Indigenous Systems with Global Quality to support the Indian Navy Initiatives.",
+    link: "READ MORE",
     href: "#",
   },
+  {
+    image: "/p4.png",
+    title: "Radars",
+    description: "As radars require high domain expertise and advanced technology capabilities in Electronics & Signal Processing, UDPL has focused efforts in the past decade in developing Indigenous Radar Test Systems, Simulators & Radar processors.",
+    link: "READ MORE",
+    href: "#",
+  },
+  {
+    image: "/p5.png",
+    title: "Communications",
+    description: "UDPL has developed a core team and expertise in the development of Indigenous advanced communications systems like Radios, robust systems solutions, and ongoing system support for a wide range of Defence Operations.",
+    link: "READ MORE",
+    href: "#",
+  }
 ]
 
 export default function HeroSec() {
-//   const [api, setApi] = useState<any>(null)
-
   const plugin = Autoplay({ delay: 4000, stopOnInteraction: false })
 
   return (
-    <section className="w-screen min-h-[400px] py-8">
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 container">
+    <section className="w-full min-h-[400px] py-8">
+      <div className="max-w-[1400px] grid grid-cols-1  md:grid-cols-2 gap-8 px-4 xl:mx-auto  ">
         <div className="flex flex-col justify-center space-y-8">
           <div>
             <h2 className="mb-4 font-mono ml-4 text-sm font-medium tracking-wider text-muted-foreground">[01] WHAT WE DO</h2>
             <h1 className="text-4xl ml-4 font-semibold leading-tight md:text-5xl lg:text-6xl">
-              We deliver innovative solutions to the world toughest challenges.
+            Innovating shipbuilding, electronics, and defense systems.
             </h1>
           </div>
           <Link
@@ -53,7 +67,7 @@ export default function HeroSec() {
           </Link>
         </div>
 
-        <div className="relative">
+        <div className="relative flex justify-end">
           <Carousel 
             className="w-full"
             plugins={[plugin]}
@@ -70,7 +84,8 @@ export default function HeroSec() {
                       priority={index === 0}
                     />
                     <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-6 text-white">
-                      <h3 className="mb-2 text-lg font-medium">{slide.title}</h3>
+                      <h3 className="mb-2 text-xl font-medium">{slide.title}</h3>
+                      <p className="mb-4 text-sm text-gray-200 line-clamp-3">{slide.description}</p>
                       <Link
                         href={slide.href}
                         className="inline-block border-b border-white/30 text-sm hover:border-white"
@@ -86,7 +101,8 @@ export default function HeroSec() {
             <CarouselNext className="right-4 size-10 rounded-full border-2 bg-white text-black" />
           </Carousel>
         </div>
-      </div>
+        </div>
+     
     </section>
   )
 }

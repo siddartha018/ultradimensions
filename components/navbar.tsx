@@ -84,7 +84,7 @@ const Navbar = () => {
 
             <Link href="/contact" className="text-gray-800 dark:text-gray-200 hover:text-blue-900 dark:hover:text-blue-400 font-medium relative group">
               Contact
-              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-900 dark:bg-blue-400 transition-all duration-300 group-hover:w-full"></span>
+              {/* <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-900 dark:bg-blue-400 transition-all duration-300 group-hover:w-full"></span> */}
             </Link>
 
             {/* <Link href="/suppliers" className="text-gray-800 dark:text-gray-200 hover:text-blue-900 dark:hover:text-blue-400 font-medium relative group">

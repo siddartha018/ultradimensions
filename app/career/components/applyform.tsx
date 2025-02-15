@@ -24,7 +24,7 @@ export default function ApplyForm() {
         {/* Left side image */}
         <div className="relative h-[500px] rounded-lg overflow-hidden shadow-md">
           <Image
-            src="/handshake.jpg"
+            src="/carepic.png"
             alt="Join Our Team"
             fill
             className="object-cover"

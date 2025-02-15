@@ -41,7 +41,7 @@ const AboutUs = () => {
           variants={itemVariants}
         >
           <Image
-            src="/company-building.jpg"
+            src="/abu1.png"
             alt="Ultra Dimensions Building"
             fill
             className="object-cover"
