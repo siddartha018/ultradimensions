@@ -29,18 +29,23 @@ const ClientCarousel = () => {
   };
 
   const clients = [
-    { name: "Indian Navy", logo: "/clients/indiannavy.png" },
-    { name: "Indian Army", logo: "/clients/indianarmy.png" },
-    { name: "Indian Air Force", logo: "/clients/indianairforce.png" },
-    { name: "DRDO", logo: "/clients/drdo.png" },
-    { name: "BEL", logo: "/clients/bel.png" },
-    { name: "HAL", logo: "/clients/hal.png" },
-    { name: "Coast Guard", logo: "/clients/coastguard.png" },
-    { name: "ISRO", logo: "/clients/isro.png" },
-    { name: "ECIL", logo: "/clients/ecil.png" },
-    { name: "NSTL", logo: "/clients/nstl.png" },
-    { name: "DLRL", logo: "/clients/dlrl.png" },
-    { name: "RCI", logo: "/clients/rci.png" }
+    { name: "Indian Navy", logo: "https://www.ultradimensions.com/wp-content/uploads/2024/06/Badge_of_the_Indian_Air_Force.svg-1-272x300.png" },
+    { name: "Indian Army", logo: "https://www.ultradimensions.com/wp-content/uploads/2024/06/client2-150x99-1.png" },
+    { name: "Indian Air Force", logo: "https://www.ultradimensions.com/wp-content/uploads/2024/06/dmde-768x423.jpg" },
+    { name: "DRDO", logo: "https://www.ultradimensions.com/wp-content/uploads/2024/06/cc11-300x300-1.jpg" },
+    { name: "BEL", logo: "https://www.ultradimensions.com/wp-content/uploads/2024/06/cc13-300x300-1.jpg" },
+    { name: "HAL", logo: "https://www.ultradimensions.com/wp-content/uploads/2024/06/9-1-300x300-1.jpg" },
+    { name: "Coast Guard", logo: "https://www.ultradimensions.com/wp-content/uploads/elementor/thumbs/3-1-300x300-1-qpazi8fxn7la01gv1nt606uix10zurm4mid6fg0czo.jpg" },
+    { name: "ISRO", logo: "https://www.ultradimensions.com/wp-content/uploads/elementor/thumbs/6-1-300x300-1-qpazpb673b9zed6uq7x29wkfwg5gsqpdxj5rhfio5g.jpg" },
+    { name: "ECIL", logo: "https://www.ultradimensions.com/wp-content/uploads/2024/06/client6-150x99-1.png" },
+    { name: "NSTL", logo: "https://www.ultradimensions.com/wp-content/uploads/2024/06/1-1-300x300-1.jpg" },
+    { name: "DLRL", logo: "https://www.ultradimensions.com/wp-content/uploads/2024/06/navy.png" },
+    { name: "RCI", logo: "https://www.ultradimensions.com/wp-content/uploads/2024/06/client3-150x99-1.png" },
+    { name: "HAL", logo: "https://www.ultradimensions.com/wp-content/uploads/2024/06/cc12-300x300-1.jpg" },
+    { name: "Coast Guard", logo: "https://www.ultradimensions.com/wp-content/uploads/elementor/thumbs/images-2-qpb0aflmoa6yawiadum8t2och61ervk8i2xkqa76bo.jpg" },
+    { name: "NSTL", logo: "https://www.ultradimensions.com/wp-content/uploads/2024/06/2-1-300x300-1.jpg" },
+    { name: "DLRL", logo: "https://www.ultradimensions.com/wp-content/uploads/2024/06/gg1-300x300-1.jpg" },
+    { name: "RCI", logo: "https://www.ultradimensions.com/wp-content/uploads/2024/06/16-1-300x300-1.jpg" }
   ];
 
   return (

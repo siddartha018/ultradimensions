@@ -11,42 +11,42 @@ const OProjects = () => {
     {
       name: "Modernization of Naval Aircraft Yards Kochi",
       description: "Modernization of NAY Kochi including repair facilities with state of Art automated machineries and Composite repair bays. The NAYs undertake servicing/repairs of Naval Aircraft, Aero Engines, Rotables and Test Equipment.",
-      image: "/projects/nay-kochi.jpg",
+      image: "/op1.png",
       year: "2023-2024",
       status: "Ongoing"
     },
     {
       name: "Modernization of Naval Aircraft Yards Goa",
       description: "Modernization of NAY Goa including repair facilities with state of Art automated machineries and Composite repair bays. The NAYs undertake servicing/repairs of Naval Aircraft, Aero Engines, Rotables and Test Equipment.",
-      image: "/projects/nay-goa.jpg",
+      image: "/op2.png",
       year: "2023-2024",
       status: "Ongoing"
     },
     {
       name: "High Pressure Hydraulic Filter",
       description: "High pressure hydraulic filter element for AN-32 Aircraft of Indian Air Force",
-      image: "/projects/hydraulic-filter.jpg",
+      image: "/op3.png",
       year: "2023-2024",
       status: "Ongoing"
     },
     {
       name: "Capital Dredging Works",
       description: "Successfully completed over Twenty Eight Lakh Cub Mtrs of Capital/Maintenance dredging in Indian Navy waters at Ship Building Centre, Visakhapatnam to meet critical MOD Strategic project requirements.",
-      image: "/projects/dredging.jpg",
+      image: "/op4.png",
       year: "2023-2024",
       status: "Ongoing"
     },
     {
       name: "Design & Fabrication of Marine Dry-dock Gates",
       description: "Rs.117 Crore contract to fabricate, assemble, test & commission 09 Nos Dry-dock Gates to replace floating caisson gates, sliding caisson gates and miter Gates for various Dry-docks of Naval dockyard Mumbai.",
-      image: "/projects/drydock.jpg",
+      image: "/op5.png",
       year: "2023-2024",
       status: "Ongoing"
     },
     {
       name: "Pipe Fabrication & Fitment",
       description: "Experience under the Belt - Pipe fabrication & fitment works",
-      image: "/projects/pipe.jpg",
+      image: "/op6.png",
       year: "2023-2024",
       status: "Ongoing"
     }
