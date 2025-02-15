@@ -1,37 +1,40 @@
-"use client"
-
-import {  Send } from "lucide-react"
-import { motion } from "framer-motion"
-import { Input } from "@/components/ui/input"
-import { Textarea } from "@/components/ui/textarea"
-import { Button } from "@/components/ui/button"
-import Image from "next/image"
+"use client";
+import { Send } from "lucide-react";
+import { motion } from "framer-motion";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { Button } from "@/components/ui/button";
+import Image from "next/image";
 
 export default function ApplyForm() {
   const formVariants = {
-    hidden: { opacity: 0, scale: 0.8 },
+    hidden: { opacity: 0, y: 20 },
     visible: {
       opacity: 1,
-      scale: 1,
+      y: 0,
       transition: {
-        type: "spring",
-        stiffness: 70
+        duration: 0.6
       }
     }
-  }
+  };
 
   return (
-    <div className="container mx-auto px-4 py-12 max-w-7xl">
+    <div className="container mx-auto px-4 py-16 max-w-7xl">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-        
         {/* Left side image */}
-        <div className="relative h-[400px] rounded-2xl overflow-hidden">
+        <div className="relative h-[500px] rounded-lg overflow-hidden shadow-md">
           <Image
-            src="/handshake.jpg" 
+            src="/handshake.jpg"
             alt="Join Our Team"
             fill
             className="object-cover"
           />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/50 to-transparent">
+            <div className="absolute bottom-0 p-8">
+              <h1 className="text-3xl font-medium text-gray-200 mb-2 tracking-tight">Join Our Team</h1>
+              <p className="text-gray-300 font-medium">Be part of our journey</p>
+            </div>
+          </div>
         </div>
 
         {/* Right side form */}
@@ -40,81 +43,82 @@ export default function ApplyForm() {
           initial="hidden"
           animate="visible"
         >
-          <div className="bg-white p-10 rounded-2xl shadow-2xl">
-            <h2 className="text-4xl font-bold text-red-600 mb-8">
-              JOIN OUR TEAM
+          <div className="bg-white/80 dark:bg-gray-900/80 backdrop-blur p-8 rounded-lg shadow-md">
+            <h2 className="text-xl font-medium text-gray-800 dark:text-gray-200 mb-6">
+              Apply Now
             </h2>
-            
-            <form className="space-y-6">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">Name *</label>
-                  <Input 
-                    required
-                    placeholder="John Doe"
-                    className="w-full border-2 border-gray-200 focus:border-red-500 rounded-lg p-3"
-                  />
-                </div>
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">Email *</label>
-                  <Input 
-                    required
-                    type="email"
-                    placeholder="john@example.com"
-                    className="w-full border-2 border-gray-200 focus:border-red-500 rounded-lg p-3"
-                  />
-                </div>
+
+            <form className="space-y-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {[
+                  { label: "Full Name", type: "text", placeholder: "Your name", required: true },
+                  { label: "Email", type: "email", placeholder: "your@email.com", required: true }
+                ].map((field, index) => (
+                  <div key={index}>
+                    <label className="block text-sm text-gray-600 dark:text-gray-400 mb-1">
+                      {field.label}
+                      {field.required && <span className="text-blue-500 ml-1">*</span>}
+                    </label>
+                    <Input 
+                      type={field.type}
+                      placeholder={field.placeholder}
+                      className="w-full bg-white/50 dark:bg-gray-800/50" 
+                    />
+                  </div>
+                ))}
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">Phone *</label>
-                  <Input 
-                    required
-                    type="tel"
-                    placeholder="+91 98765 43210"
-                    className="w-full border-2 border-gray-200 focus:border-red-500 rounded-lg p-3"
-                  />
-                </div>
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">Position Applied For *</label>
-                  <Input 
-                    required
-                    placeholder="Software Engineer"
-                    className="w-full border-2 border-gray-200 focus:border-red-500 rounded-lg p-3"
-                  />
-                </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {[
+                  { label: "Phone", type: "tel", placeholder: "Your phone number", required: true },
+                  { label: "Position", type: "text", placeholder: "Position applying for", required: true }
+                ].map((field, index) => (
+                  <div key={index}>
+                    <label className="block text-sm text-gray-600 dark:text-gray-400 mb-1">
+                      {field.label}
+                      {field.required && <span className="text-blue-500 ml-1">*</span>}
+                    </label>
+                    <Input 
+                      type={field.type}
+                      placeholder={field.placeholder}
+                      className="w-full bg-white/50 dark:bg-gray-800/50" 
+                    />
+                  </div>
+                ))}
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-gray-700 mb-2">Upload Resume *</label>
+                <label className="block text-sm text-gray-600 dark:text-gray-400 mb-1">
+                  Resume<span className="text-blue-500 ml-1">*</span>
+                </label>
                 <Input
-                  required 
                   type="file"
                   accept=".pdf,.doc,.docx"
-                  className="w-full border-2 border-gray-200 focus:border-red-500 rounded-lg p-3"
+                  className="w-full bg-white/50 dark:bg-gray-800/50"
                 />
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-gray-700 mb-2">Cover Letter</label>
-                <Textarea
-                  placeholder="Tell us why you'd be a great fit..."
-                  className="w-full min-h-[200px] border-2 border-gray-200 focus:border-red-500 rounded-lg p-3"
+                <label className="block text-sm text-gray-600 dark:text-gray-400 mb-1">
+                  Cover Letter
+                </label>
+                <Textarea 
+                  placeholder="Tell us about yourself..."
+                  className="w-full h-32 bg-white/50 dark:bg-gray-800/50"
                 />
               </div>
 
               <Button
                 type="submit"
-                className="w-full bg-gradient-to-r from-red-500 to-red-600 text-white font-bold py-4 px-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-2"
+                className="w-full bg-gray-900 dark:bg-gray-100 text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200 transition-colors flex items-center justify-center gap-2"
               >
-                <Send className="h-5 w-5" />
-                Submit Application
+                <Send className="h-4 w-4" />
+                <span>Submit Application</span>
               </Button>
             </form>
           </div>
         </motion.div>
       </div>
     </div>
-  )
+  );
 }

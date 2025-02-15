@@ -2,127 +2,167 @@ import React from 'react';
 import { Facebook, Twitter, Youtube, Instagram, Linkedin, ArrowRight } from 'lucide-react';
 import Image from 'next/image';
 import { Montserrat } from 'next/font/google';
+import Link from 'next/link';
 
 const montserrat = Montserrat({ subsets: ['latin'] });
 
 const Footer = () => {
   return (
-    <div className={`bg-white text-black ${montserrat.className}`}>
+    <footer className={`w-screen bg-black text-white ${montserrat.className}`}>
       <div className="max-w-7xl mx-auto px-6 py-12">
         {/* Main footer content */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
           {/* Left section */}
-          <div className="col-span-7 grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div className="col-span-12 grid grid-cols-1 md:grid-cols-4 gap-8">
             {/* HELPFUL LINKS text */}
-            <div className="col-span-4 mb-6">
-              <h2 className="text-3xl font-bold tracking-wider text-black">HELPFUL LINKS</h2>
-              <div className="w-12 h-1 bg-black mt-2"></div>
+            <div className="col-span-4 mb-6 group">
+              <h2 className="text-3xl font-bold tracking-wider text-white transition-transform duration-300 group-hover:translate-x-2 text-center">
+                HELPFUL LINKS
+              </h2>
+              <div className="w-12 h-1 bg-white mt-2 transition-all duration-300 group-hover:w-24 mx-auto"></div>
             </div>
 
-            {/* First column */}
-            <div className="space-y-4">
-              <h3 className="font-semibold text-lg">What We Do</h3>
-              <ul className="space-y-2 text-gray-600">
-                <li><a href="#" className="hover:text-black transition-colors">ULTRA WASHTEX PVT LTD</a></li>
-                <li><a href="#" className="hover:text-black transition-colors">ULTRA AGRO FARMS PVT LTD</a></li>
-              </ul>
-            </div>
-
-            {/* Second column */}
-            <div className="space-y-4">
-              <h3 className="font-semibold text-lg">Who We Are</h3>
-              <ul className="space-y-2 text-gray-600">
-                <li><a href="#" className="hover:text-black transition-colors">ULTRA AVENUES PVT LTD</a></li>
-                <li><a href="#" className="hover:text-black transition-colors">VANDANA AUTOMOBILES</a></li>
-                <li><a href="#" className="hover:text-black transition-colors">SUHAS MOVIE CUBES</a></li>
-                <li><a href="#" className="hover:text-black transition-colors">SHRAVANA POWER</a></li>
-                <li><a href="#" className="hover:text-black transition-colors">ULTRA BLOO</a></li>
-                <li><a href="#" className="hover:text-black transition-colors">About Us</a></li>
-              </ul>
-            </div>
-
-            {/* Third column */}
-            <div className="space-y-4">
-              <h3 className="font-semibold text-lg">Information</h3>
-              <ul className="space-y-2 text-gray-600">
-                <li><a href="#" className="hover:text-black transition-colors">NAVAL ELECTRONIC</a></li>
-                <li><a href="#" className="hover:text-black transition-colors">RADAR</a></li>
-                <li><a href="#" className="hover:text-black transition-colors">COMMUNICATIONS</a></li>
-                <li><a href="#" className="hover:text-black transition-colors">ELECTRONIC WARFARE</a></li>
-                <li><a href="#" className="hover:text-black transition-colors">MARINE</a></li>
-              </ul>
-            </div>
-
-            {/* Fourth column */}
-            <div className="space-y-4">
-              <h3 className="font-semibold text-lg">Connect</h3>
-              <ul className="space-y-2 text-gray-600">
-                <li><a href="#" className="hover:text-black transition-colors">Contact Us</a></li>
-                <li><a href="#" className="hover:text-black transition-colors">Media Relations</a></li>
-                <li><a href="#" className="hover:text-black transition-colors">Multimedia</a></li>
-                <li><a href="#" className="hover:text-black transition-colors">Disclosures</a></li>
-              </ul>
-            </div>
-          </div>
-
-          {/* Right section - Newsletter */}
-          <div className="col-span-5 md:pl-12 border-l border-gray-200">
-            <h2 className="text-3xl font-bold mb-4">Join the Vector Star newsletter</h2>
-            <p className="text-gray-600 mb-6">
-              Get articles on the innovative projects UD Group scientists and engineers are working on right now.
-            </p>
-            <button className="bg-black text-white px-6 py-3 flex items-center space-x-2 hover:bg-gray-800 transition-colors rounded-lg shadow-md">
-              <span className="font-semibold">SIGN UP NOW</span>
-              <ArrowRight className="w-4 h-4" />
-            </button>
+            {/* Footer columns */}
+            {footerColumns.map((column, index) => (
+              <div key={index} className="space-y-4">
+                <h3 className="font-semibold text-lg">
+                  {column.title}
+                </h3>
+                <ul className="space-y-2 text-gray-300">
+                  {column.links.map((link, linkIndex) => (
+                    <li key={linkIndex} className="transform transition-all duration-300 hover:-translate-y-1">
+                      <Link
+                        href="#" 
+                        className="inline-flex items-center hover:text-white transition-colors group relative"
+                      >
+                        <span className="mr-1">{link}</span>
+                        <ArrowRight className="w-4 h-4 opacity-0 -translate-x-2 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0" />
+                        <span className="absolute -bottom-0.5 left-0 w-full h-0.5 bg-white transform scale-x-0 transition-transform duration-300 group-hover:scale-x-100"></span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </div>
         </div>
 
         {/* Bottom footer */}
-        <div className="mt-16 pt-8 border-t border-gray-200">
+        <div className="mt-16 pt-8 border-t border-gray-800">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
             {/* Logo and copyright */}
-            <div className="flex items-center space-x-4">
-              <div className="relative h-8 w-[120px]">
+            <div className="flex items-center space-x-4 group">
+              <div className="relative h-12 w-[150px] transition-transform duration-300 group-hover:scale-105">
                 <Image
-                  src="/api/placeholder/120/40"
+                  src="https://www.ultradimensions.com/wp-content/uploads/2020/12/unnamed-1.png"
                   alt="UD Group Logo"
                   fill
                   className="object-contain"
+                  priority
                 />
               </div>
-              <div className="text-sm text-gray-600">
-                © 2024 ULTRA DIMENSIONS.<br />
+              <div className="text-sm text-gray-300">
+                © {new Date().getFullYear()} ULTRA DIMENSIONS.<br />
                 All Rights Reserved.
               </div>
             </div>
 
             {/* Legal links */}
-            <div className="flex flex-col space-y-2 text-sm text-gray-600">
-              <a href="#" className="hover:text-black transition-colors">Privacy</a>
-              <a href="#" className="hover:text-black transition-colors">Terms of Use</a>
-              <a href="#" className="hover:text-black transition-colors">Cookies</a>
+            <div className="flex flex-wrap justify-center gap-6 text-sm text-gray-300">
+              {['Privacy Policy', 'Terms of Use', 'Cookie Policy'].map((text, index) => (
+                <Link
+                  key={index} 
+                  href="#" 
+                  className="relative overflow-hidden group hover:text-white transition-colors"
+                >
+                  {text}
+                  <span className="absolute bottom-0 left-0 w-full h-0.5 bg-white transform scale-x-0 transition-transform duration-300 group-hover:scale-x-100"></span>
+                </Link>
+              ))}
             </div>
 
             {/* Social links */}
-            <div className="flex flex-col space-y-4">
-              <div className="flex justify-between items-center">
-                <span className="text-sm">Social Media</span>
-                <span className="text-sm">[ STOCK PRICE ]</span>
+            <div className="flex flex-col space-y-4 md:items-end">
+              <div className="flex justify-between items-center w-full md:w-auto">
+                <span className="text-sm font-medium">Connect With Us</span>
               </div>
               <div className="flex space-x-4">
-                <Facebook className="w-5 h-5 hover:text-gray-600 cursor-pointer" />
-                <Twitter className="w-5 h-5 hover:text-gray-600 cursor-pointer" />
-                <Youtube className="w-5 h-5 hover:text-gray-600 cursor-pointer" />
-                <Linkedin className="w-5 h-5 hover:text-gray-600 cursor-pointer" />
-                <Instagram className="w-5 h-5 hover:text-gray-600 cursor-pointer" />
+                {[
+                  { icon: Facebook, link: '#', label: 'Facebook' },
+                  { icon: Twitter, link: '#', label: 'Twitter' },
+                  { icon: Youtube, link: '#', label: 'Youtube' },
+                  { icon: Linkedin, link: '#', label: 'LinkedIn' },
+                  { icon: Instagram, link: '#', label: 'Instagram' }
+                ].map(({ icon: Icon, link, label }, index) => (
+                  <Link 
+                    key={index}
+                    href={link}
+                    aria-label={label}
+                    className="group"
+                  >
+                    <Icon className="w-5 h-5 transform transition-all duration-300 group-hover:scale-125 group-hover:text-blue-400" />
+                  </Link>
+                ))}
               </div>
             </div>
           </div>
         </div>
       </div>
-    </div>
+    </footer>
   );
 };
+
+const footerColumns = [
+  {
+    title: "Groups of Companies",
+    links: [
+      "ULTRA AUDIO MASTER PVT LTD",
+      "ULTRA AUDIO POWER PVT LTD",
+      "ULTRA MATRIX PVT LTD",
+      "ULTRA MARINE SYSTEMS",
+      "ULTRA MARINE CYBER PVT LTD",
+      "BRAHMAANI POWER PROJECTS",
+      "ULTRA BLOG",
+      "SENORA - THE BOUTIQUE",
+      "ULTRA MATRIX GURU INDUSTRY",
+      "AMERICAN SKILLS AND SYSTEMS"
+    ]
+  },
+  {
+    title: "Products",
+    links: [
+      "NAVAL ELECTRONIC SYSTEM",
+      "RADAR",
+      "COMMUNICATIONS",
+      "ELECTRONIC WARFARE",
+      "MARINE",
+      "MACHINING",
+      "MANUFACTURING AND FABRICATION"
+    ]
+  },
+  {
+    title: "Our Presence",
+    links: [
+      "New Delhi",
+      "Mumbai",
+      "Goa",
+      "Cochin",
+      "Karwar",
+      "Hyderabad",
+      "Port Blair",
+      "Kolkata",
+      "St.Petersburg (Russia)"
+    ]
+  },
+  {
+    title: "Connect",
+    links: [
+      "Contact Us",
+      "Media Relations", 
+      "Investor Relations",
+      "News & Events"
+    ]
+  }
+];
 
 export default Footer;
