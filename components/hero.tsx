@@ -1,4 +1,4 @@
-
+import { ArrowRight } from "lucide-react";
 
 export default function HeroSection() {
   return (
@@ -17,7 +17,7 @@ export default function HeroSection() {
       <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/20 to-transparent" />
 
       {/* Content Container */}
-      {/* <div className="absolute bottom-0 left-0 w-full flex items-start justify-start p-4">
+      <div className="absolute bottom-0 left-0 w-full flex items-start justify-start p-4">
         <div className="w-full text-left">
           <div className="max-w-5xl py-16 md:py-32">
             <div className="max-w-3xl space-y-6">
@@ -34,7 +34,7 @@ export default function HeroSection() {
             </div>
           </div>
         </div>
-      </div> */}
+      </div>
     </div>
   );
 }
