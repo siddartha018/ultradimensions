@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 const Footer = () => {
   return (
-    <footer className="w-full  text-black bg-blue-200 overflow-hidden font-poppins">
+    <footer className="w-full  text-black bg-blue-400 overflow-hidden font-poppins">
       <div className="max-w-7xl  mx-auto px-4 sm:px-6 py-8 sm:py-12">
         {/* Main footer content */}
         <div className="space-y-8 ">
