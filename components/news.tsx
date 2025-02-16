@@ -10,42 +10,42 @@ const LatestNews = () => {
     {
       name: "Modernization of Naval Aircraft Yards Kochi",
       description: "Modernization of NAY Kochi including repair facilities with state of Art automated machineries and Composite repair bays. The NAYs undertake servicing/repairs of Naval Aircraft, Aero Engines, Rotables and Test Equipment.",
-      image: "/op1.png",
+      image: "https://www.lockheedmartin.com/content/dam/lockheed-martin/rms/photo/maritime-systems/hypersonics.jpg.pc-adaptive.1280.medium.jpg",
       year: "2023-2024",
       status: "Ongoing"
     },
     {
       name: "Modernization of Naval Aircraft Yards Goa", 
       description: "Modernization of NAY Goa including repair facilities with state of Art automated machineries and Composite repair bays. The NAYs undertake servicing/repairs of Naval Aircraft, Aero Engines, Rotables and Test Equipment.",
-      image: "/op2.png",
+      image: "https://www.lockheedmartin.com/content/dam/lockheed-martin/rms/photo/masthead/cyber-ad-1920x1125.jpg.pc-adaptive.1280.medium.jpg",
       year: "2023-2024",
       status: "Ongoing"
     },
     {
       name: "High Pressure Hydraulic Filter",
       description: "High pressure hydraulic filter element for AN-32 Aircraft of Indian Air Force",
-      image: "/op3.png", 
+      image: "https://www.lockheedmartin.com/content/dam/lockheed-martin/eo/photo/campaign/21cwf/artificial-intelligence-1920.jpg.pc-adaptive.1280.medium.jpg", 
       year: "2023-2024",
       status: "Ongoing"
     },
     {
       name: "Capital Dredging Works",
       description: "Successfully completed over Twenty Eight Lakh Cub Mtrs of Capital/Maintenance dredging in Indian Navy waters at Ship Building Centre, Visakhapatnam to meet critical MOD Strategic project requirements.",
-      image: "/op4.png",
+      image: "https://www.lockheedmartin.com/content/dam/lockheed-martin/rms/photo/joint-all-domain-operations/JADO-1920x1125.jpg.pc-adaptive.1280.medium.jpg",
       year: "2023-2024", 
       status: "Ongoing"
     },
     {
       name: "Design & Fabrication of Marine Dry-dock Gates",
       description: "Rs.117 Crore contract to fabricate, assemble, test & commission 09 Nos Dry-dock Gates to replace floating caisson gates, sliding caisson gates and miter Gates for various Dry-docks of Naval dockyard Mumbai.",
-      image: "/op5.png",
+      image: "https://www.lockheedmartin.com/content/dam/lockheed-martin/rms/photo/maritime-systems/Undersea-SI.jpg.pc-adaptive.1280.medium.jpg",
       year: "2023-2024",
       status: "Ongoing"
     },
     {
       name: "Pipe Fabrication & Fitment",
       description: "Experience under the Belt - Pipe fabrication & fitment works",
-      image: "/op6.png",
+      image: "https://www.lockheedmartin.com/content/dam/lockheed-martin/rms/photo/naval-launchers-and-munitions/Launchers-Video-Masthead.jpg.pc-adaptive.768.medium.jpg",
       year: "2023-2024",
       status: "Ongoing"
     }

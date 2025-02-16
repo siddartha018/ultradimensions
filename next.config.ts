@@ -6,10 +6,10 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "www.ultradimensions.com",
+        hostname: "www.ultradimensions.com,",
       },
     ],
-    domains: ["www.ultradimensions.com"],
+    domains: ["www.ultradimensions.com","www.lockheedmartin.com"],
   },
 };
 

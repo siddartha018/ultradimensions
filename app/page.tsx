@@ -7,6 +7,10 @@ import Navbar from '@/components/navbar'
 import HeroSec from '@/components/herocarousel'
 import Promise from '@/components/promise'
 
+import { WorldMapDemo } from '@/components/worldconnection'
+
+
+
 const page = () => {
   return (
     <div>
@@ -15,6 +19,8 @@ const page = () => {
       <HeroSec/>
       <Promise/>
       <LatestNews/>
+      <WorldMapDemo/>
+      {/* <LogoCarouselBasic/> */}
       {/* <VideoShorts/> */}
       <Footer/>
     </div>

@@ -2,11 +2,11 @@
 
 export default function HeroSection() {
   return (
-    <div className="relative h-screen min-h-[400px] w-full overflow-hidden">
+    <div className="relative h-3/4 min-h-[670px] w-full overflow-hidden">
       {/* Background Video */}
       <video
         className="absolute inset-0 w-full h-full object-cover"
-        src="udpvid.mp4"
+        src="herovid.mp4"
         autoPlay
         muted
         loop

@@ -1,23 +1,19 @@
 import React from 'react';
 import { Facebook, Twitter, Youtube, Instagram, Linkedin, ArrowRight } from 'lucide-react';
 import Image from 'next/image';
-import { Montserrat } from 'next/font/google';
 import Link from 'next/link';
-
-const montserrat = Montserrat({ subsets: ['latin'] });
 
 const Footer = () => {
   return (
-    <footer className={`w-full bg-white text-black ${montserrat.className} overflow-hidden`}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+    <footer className="w-full  text-black bg-blue-200 overflow-hidden font-poppins">
+      <div className="max-w-7xl  mx-auto px-4 sm:px-6 py-8 sm:py-12">
         {/* Main footer content */}
-        <div className="space-y-8">
+        <div className="space-y-8 ">
           {/* HELPFUL LINKS text */}
           <div className="group text-center">
             <h2 className="text-2xl sm:text-3xl font-bold tracking-wider text-black transition-transform duration-300 group-hover:translate-x-2">
               OTHER DETAILS
             </h2>
-            <div className="w-12 h-1 bg-white mt-2 transition-all duration-300 group-hover:w-24 mx-auto"></div>
           </div>
 
           {/* Footer columns */}
@@ -113,28 +109,28 @@ const footerColumns = [
   {
     title: "Groups of Companies",
     links: [
-      "ULTRA AUDIO MASTER PVT LTD",
-      "ULTRA AUDIO POWER PVT LTD",
-      "ULTRA MATRIX PVT LTD",
-      "ULTRA MARINE SYSTEMS",
-      "ULTRA MARINE CYBER PVT LTD",
-      "BRAHMAANI POWER PROJECTS",
-      "ULTRA BLOG",
-      "SENORA - THE BOUTIQUE",
-      "ULTRA MATRIX GURU INDUSTRY",
-      "AMERICAN SKILLS AND SYSTEMS"
+      "Ultra Audio Master Pvt Ltd",
+      "Ultra Audio Power Pvt Ltd",
+      "Ultra Matrix Pvt Ltd",
+      "Ultra Marine Systems",
+      "Ultra Marine Cyber Pvt Ltd",
+      "Brahmaani Power Projects",
+      "Ultra Blog",
+      "Senora - The Boutique",
+      "Ultra Matrix Guru Industry",
+      "Americans Skills And Systems"
     ]
   },
   {
     title: "Products",
     links: [
-      "NAVAL ELECTRONIC SYSTEM",
-      "RADAR",
-      "COMMUNICATIONS",
-      "ELECTRONIC WARFARE",
-      "MARINE",
-      "MACHINING",
-      "MANUFACTURING AND FABRICATION"
+      "Naval Electronic System",
+      "Radar",
+      "Communications",
+      "Electronic Warfare",
+      "Marine",
+      "Machining",
+      "Manufacturing And Fabrication"
     ]
   },
   {

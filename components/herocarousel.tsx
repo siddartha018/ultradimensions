@@ -9,35 +9,35 @@ import Autoplay from "embla-carousel-autoplay"
 
 const slides = [
   {
-    image: "/p1.png",
+    image: "https://www.lockheedmartin.com/content/dam/lockheed-martin/rms/photo/f35-training/MMRT_2_800x450.jpg.pc-adaptive.1280.medium.jpg",
     title: "Naval Ship Building",
     description: "Ultra Dimensions has developed competence in the area of design, manufacture, outfitting, installation, test and trial of systems onboard new construction submarines. For the past 18 years we are associated with work related to fabrication, pipe design, development and fabrication as per the 2D/3D drawings for installation onboard underwater vessels.",
     link: "READ MORE",
     href: "#",
   },
   {
-    image: "/p2.png",
+    image: "https://www.lockheedmartin.com/content/dam/lockheed-martin/mfc/photo/missile-defense/mfc-pac-3-mse-masthead-1.jpg.pc-adaptive.1280.medium.jpg",
     title: "Naval Repairs & Upgrades", 
     description: "We have successfully executed project related to retrofitting onboard ships and submarines. We have executed major retrofitting of fuel systems, hydraulic systems, seawater systems and firemain system onboard INS Jalashwa along with refurbishment of various types of valves.",
     link: "READ MORE",
     href: "#",
   },
   {
-    image: "/p3.png",
+    image: "https://www.lockheedmartin.com/content/dam/lockheed-martin/rms/photo/training/Training-Human-and-AI-Teams.jpg.pc-adaptive.1280.medium.jpg",
     title: "Naval Electronic Systems",
     description: "Naval Electronic Systems are a vital part of Ships & Submarines in Defence Sector. As majority of the Electronic Systems used to be imported, we have started focusing on developing Indigenous Systems with Global Quality to support the Indian Navy Initiatives.",
     link: "READ MORE",
     href: "#",
   },
   {
-    image: "/p4.png",
+    image: "https://www.lockheedmartin.com/content/dam/lockheed-martin/rms/photo/lcs/lcs-masthead.jpg.pc-adaptive.1280.medium.jpg",
     title: "Radars",
     description: "As radars require high domain expertise and advanced technology capabilities in Electronics & Signal Processing, UDPL has focused efforts in the past decade in developing Indigenous Radar Test Systems, Simulators & Radar processors.",
     link: "READ MORE",
     href: "#",
   },
   {
-    image: "/p5.png",
+    image: "https://www.lockheedmartin.com/content/dam/lockheed-martin/rms/photo/electronic-warfare/EW-Hero.jpg.pc-adaptive.1280.medium.jpg",
     title: "Communications",
     description: "UDPL has developed a core team and expertise in the development of Indigenous advanced communications systems like Radios, robust systems solutions, and ongoing system support for a wide range of Defence Operations.",
     link: "READ MORE",
