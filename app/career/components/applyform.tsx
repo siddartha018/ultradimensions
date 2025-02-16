@@ -24,7 +24,7 @@ export default function ApplyForm() {
         {/* Left side image */}
         <div className="relative h-[500px] rounded-lg overflow-hidden shadow-md">
           <Image
-            src="/carepic.png"
+            src="https://www.northropgrumman.com/_next/image?url=https%3A%2F%2Fcdn.northropgrumman.com%2F-%2Fmedia%2Fglobal-presence%2Fngc-in-australia-capabilities-card.jpg%3Fh%3D500%26iar%3D0%26w%3D600%26rev%3Dbda93bc963634123bea3e6d11e5a10e9&w=640&q=100"
             alt="Join Our Team"
             fill
             className="object-cover"

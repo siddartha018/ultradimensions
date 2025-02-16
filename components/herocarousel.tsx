@@ -59,7 +59,7 @@ export default function HeroSec() {
             </h1>
           </div>
           <Link
-            href="#"
+            href="/aboutus"
             className="group flex ml-4 w-fit items-center gap-2 bg-blue-600 px-6 py-3 font-semibold text-white transition-colors hover:bg-blue-700"
           >
             LEARN MORE

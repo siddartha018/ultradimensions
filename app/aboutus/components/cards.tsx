@@ -1,110 +1,112 @@
-"use client";
+import React from 'react';
 
-import { MapPin, Mail, Phone, Send } from "lucide-react";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
-import Image from "next/image";
+interface Article {
+  id: number;
+  title: string;
+  description: string;
+  imageUrl: string;
+  category?: string;
+}
 
-export default function ContactPage() {
+const articles: Article[] = [
+  {
+    id: 1,
+    title: "AEGIS, Shield of the Fleet",
+    description: "During the tension-filled 1960s, as Russian and American submarines and surface combatants carefully jockeyed for position across the globe, Soviet engineers quietly turned their attention toward a new weapon capable of breaking the longstanding naval stalemate.",
+    imageUrl: "https://www.lockheedmartin.com/content/dam/lockheed-martin/eo/photo/historical-programs/lantirn/lantirn-lead.jpg.pc-adaptive.768.medium.jpg",
+    category: "Naval Defense"
+  },
+  {
+    id: 2,
+    title: "Ad Astra: Real Life Engineers Influencing Hollywood",
+    description: "Learn how Lockheed Martin partnered with Ad Astra's film creative team to share what it's really like to live and work in deep space.",
+    imageUrl: "https://www.lockheedmartin.com/content/dam/lockheed-martin/eo/photo/historical-programs/a2100/a2100-lead.jpg.pc-adaptive.768.medium.jpg",
+    category: "Space & Film"
+  },
+  {
+    id: 3,
+    title: "Air Power Wonder: the B-10",
+    description: "When the first candidate for a new bomber for the U.S. Army Air Corps, a tri-motor aircraft from Henry Ford, ascended into the skies over Wright Field near Dayton, Ohio, in the fall of 1932, U.S. military officials were hesitant.",
+    imageUrl: "https://www.lockheedmartin.com/content/dam/lockheed-martin/eo/photo/historical-programs/aegis/aegis-sunset-lead.jpg.pc-adaptive.768.medium.jpg",
+    category: "Aviation History"
+  },
+  {
+    id: 4,
+    title: "America's Weather Sentinel in the Sky: GOES-R",
+    description: "One of the earliest weather maps was a crude drawing of Edmund Halley about 300 years ago—before he observed the famous comet he's better known for—showing an approximation of prevailing wind directions over the oceans of the world.",
+    imageUrl: "https://www.lockheedmartin.com/content/dam/lockheed-martin/eo/photo/historical-programs/copperhead/PC009-001-copperhead.jpg.pc-adaptive.768.medium.jpg",
+    category: "Space Technology"
+  },
+  {
+    id: 5,
+    title: "Aviation Archaeology: Drawing From the Past",
+    description: "Every so often employees at Lockheed Martin Aeronautics are asked to clean house. They go through their desk drawers and file cabinets to discard old and unnecessary materials to make space for the new.",
+    imageUrl: "https://www.lockheedmartin.com/content/dam/lockheed-martin/eo/photo/historical-programs/f-111/f-111-lead.jpg.pc-adaptive.768.medium.jpg",
+    category: "Heritage"
+  },
+  {
+    id: 6,
+    title: "B-57",
+    description: "On July 20, 1953, Martin Marietta's chief test pilot O.E. Pat Tibbs climbed aboard the company's inaugural B-57 bomber for its first official test flight - a day military officials had been anxiously awaiting for the previous three years.",
+    imageUrl: "https://www.lockheedmartin.com/content/dam/lockheed-martin/eo/photo/historical-programs/fbm/ssb-740-uss-rhode-island-sunset-1920.jpg.pc-adaptive.768.medium.jpg",
+    category: "Aviation History"
+  }
+];
+
+const ArticleGrid = () => {
   return (
-    <div className="container mx-auto px-6 py-16 max-w-5xl">
-      <div className="text-center mb-12">
-        <h1 className="text-4xl font-semibold bg-gradient-to-r from-gray-900 to-gray-700 text-transparent bg-clip-text dark:from-gray-100 dark:to-gray-300 mb-4">
-          Contact Us
-        </h1>
-        <p className="text-gray-600 dark:text-gray-300 text-lg max-w-lg mx-auto">
-          Reach out to our team. We’d love to hear from you.
-        </p>
-      </div>
-
-      <div className="flex justify-center mb-12">
-        <Card className="w-full md:w-3/4 bg-gradient-to-r from-gray-50 to-gray-100 dark:from-gray-800 dark:to-gray-900 shadow-xl rounded-xl border-0">
-          <CardContent className="p-6">
-            <div className="relative w-full h-64 rounded-lg overflow-hidden shadow-lg">
-              <Image
-                src="https://www.northropgrumman.com/_next/image?url=https%3A%2F%2Fcdn.northropgrumman.com%2F-%2Fmedia%2Fwp-content%2Fuploads%2FDigital-Transformation-UAV-banner%2FAI-Hero%2FDigital-Transformation-Artificial-Intelligence.jpg%3Fh%3D1000%26iar%3D0%26w%3D2000%26rev%3D4ee20d40adcd405ea26dacbf1aa74802&w=1920&q=100"
-                alt="Office Image"
-                layout="fill"
-                objectFit="cover"
+    <div className="max-w-7xl mx-auto px-4 py-12 bg-gray-50">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {articles.map((article) => (
+          <div 
+            key={article.id}
+            className="group relative bg-white rounded-lg shadow-lg overflow-hidden transform transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+          >
+            {/* Image Container */}
+            <div className="relative h-48 overflow-hidden">
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10" />
+              <img
+                src={article.imageUrl}
+                alt={article.title}
+                className="w-full h-full object-cover transform transition-transform duration-500 group-hover:scale-105"
               />
+              {/* {article.category && (
+                <span className="absolute top-4 left-4 z-20 px-3 py-1 bg-white/90 text-gray-800 text-xs font-semibold rounded-full">
+                  {article.category}
+                </span>
+              )} */}
             </div>
-          </CardContent>
-        </Card>
-      </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-        {[{ icon: MapPin, title: "Location", content: "Plot No.2B.3, Visakhapatnam-531163" },
-          { icon: Mail, title: "Email", content: "info@ultradimensions.com" },
-          { icon: Phone, title: "Phone", content: "08933-293333\n+91-08933-293666" }
-        ].map((item, index) => (
-          <Card key={index} className="bg-white/80 dark:bg-gray-900/80 shadow-lg rounded-lg p-6 border-0">
-            <CardContent className="flex items-center gap-4">
-              <item.icon className="h-6 w-6 text-gray-900 dark:text-gray-100" />
-              <div>
-                <h3 className="text-lg font-medium text-gray-900 dark:text-gray-100">{item.title}</h3>
-                <p className="text-gray-600 dark:text-gray-400 text-sm whitespace-pre-line">{item.content}</p>
-              </div>
-            </CardContent>
-          </Card>
-        ))}
-      </div>
-
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
-        <div className="h-96 rounded-xl overflow-hidden shadow-xl">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3798.3861247559604!2d83.3235!3d17.8234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDQ5JzM0LjIiTiA4M8KwMTknMjQuNiJF!5e0!3m2!1sen!2sin!4v1635134844559!5m2!1sen!2sin"
-            width="100%"
-            height="100%"
-            style={{ border: 0 }}
-            allowFullScreen
-            loading="lazy"
-          />
-        </div>
-
-        <div className="bg-gradient-to-r from-gray-100 to-gray-200 dark:from-gray-800 dark:to-gray-900 p-8 rounded-xl shadow-xl">
-          <h2 className="text-2xl font-medium text-gray-900 dark:text-gray-100 mb-6">
-            Send a Message
-          </h2>
-          <form className="space-y-4">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {[{ label: "Name", type: "text", placeholder: "Your name" },
-                { label: "Email", type: "email", placeholder: "your@email.com", required: true }
-              ].map((field, index) => (
-                <div key={index}>
-                  <label className="block text-sm text-gray-600 dark:text-gray-400 mb-1">
-                    {field.label} {field.required && <span className="text-blue-500">*</span>}
-                  </label>
-                  <Input 
-                    type={field.type}
-                    placeholder={field.placeholder}
-                    className="w-full bg-white/60 dark:bg-gray-800/60 border border-gray-300 dark:border-gray-700 rounded-lg shadow-sm" 
+            {/* Content */}
+            <div className="p-6">
+              <h3 className="text-xl font-bold text-gray-900 mb-3 line-clamp-2">
+                {article.title}
+              </h3>
+              <p className="text-gray-600 text-sm line-clamp-3 mb-4">
+                {article.description}
+              </p>
+              <button className="inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-800 transition-colors">
+                LEARN MORE
+                <svg 
+                  className="ml-2 w-4 h-4 transform transition-transform group-hover:translate-x-1" 
+                  fill="none" 
+                  stroke="currentColor" 
+                  viewBox="0 0 24 24"
+                >
+                  <path 
+                    strokeLinecap="round" 
+                    strokeLinejoin="round" 
+                    strokeWidth={2} 
+                    d="M9 5l7 7-7 7" 
                   />
-                </div>
-              ))}
+                </svg>
+              </button>
             </div>
-            <div>
-              <label className="block text-sm text-gray-600 dark:text-gray-400 mb-1">Phone *</label>
-              <Input 
-                type="tel"
-                placeholder="Your phone number"
-                className="w-full bg-white/60 dark:bg-gray-800/60 border border-gray-300 dark:border-gray-700 rounded-lg shadow-sm" 
-              />
-            </div>
-            <div>
-              <label className="block text-sm text-gray-600 dark:text-gray-400 mb-1">Message</label>
-              <Textarea 
-                placeholder="Your message"
-                className="w-full h-28 bg-white/60 dark:bg-gray-800/60 border border-gray-300 dark:border-gray-700 rounded-lg shadow-sm"
-              />
-            </div>
-            <Button className="w-full bg-gradient-to-r from-gray-900 to-gray-700 dark:from-gray-100 dark:to-gray-400 text-white dark:text-gray-900 rounded-lg shadow-lg">
-              <Send className="w-5 h-5 mr-2" /> Send Message
-            </Button>
-          </form>
-        </div>
+          </div>
+        ))}
       </div>
     </div>
   );
-}
+};
+
+export default ArticleGrid;

@@ -1,5 +1,6 @@
 import Image from "next/image"
-import { Button } from "@/components/ui/button"
+
+import Link from "next/link"
 
 export default function JoinSection() {
   return (
@@ -25,12 +26,13 @@ export default function JoinSection() {
           <p className="text-xl md:text-2xl text-white/90">
             We are Defining Possible Every Day
           </p>
-          <Button 
-            size="lg" 
-            className="bg-blue-600 hover:bg-blue-700 text-white"
-          >
-            Join Our Team
-          </Button>
+          <br />
+          <br />
+          <Link href="/career" passHref legacyBehavior>
+    <a className="bg-blue-600 hover:bg-blue-700 text-white py-3 px-6 mt-400 rounded-lg font-medium"> 
+        Join Our Team
+    </a>
+</Link>
         </div>
       </div>
     </section>
