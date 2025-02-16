@@ -9,7 +9,7 @@ const nextConfig: NextConfig = {
         hostname: "www.ultradimensions.com,",
       },
     ],
-    domains: ["www.ultradimensions.com","www.lockheedmartin.com"],
+    domains: ["www.ultradimensions.com","www.lockheedmartin.com","www.northropgrumman.com"],
   },
 };
 

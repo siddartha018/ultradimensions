@@ -51,17 +51,17 @@ const Vision = () => {
           {/* Right Image */}
           <div className="relative h-[600px] rounded-2xl overflow-hidden shadow-2xl">
             <Image
-              src="/chairman.png"
+              src="https://www.lockheedmartin.com/content/dam/lockheed-martin/aero/photo/f22/f-22_3.jpg.pc-adaptive.768.medium.jpg"
               alt="Chairman"
               fill
               className="object-cover"
               priority
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/50 to-transparent">
-              <div className="absolute bottom-0 p-8">
+              {/* <div className="absolute bottom-0 p-8">
                 <h3 className="text-white text-3xl font-bold mb-2 tracking-tight">Our Chairman</h3>
                 <p className="text-gray-200 font-medium">Leading with Vision and Innovation</p>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>

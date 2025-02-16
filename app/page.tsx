@@ -9,6 +9,9 @@ import Promise from '@/components/promise'
 
 import { WorldMapDemo } from '@/components/worldconnection'
 
+import CapabilitiesSection from '@/components/typesof'
+import JoinSection from '@/components/join'
+
 
 
 const page = () => {
@@ -18,10 +21,12 @@ const page = () => {
       <HeroSection/>
       <HeroSec/>
       <Promise/>
-      <LatestNews/>
+      <CapabilitiesSection/>
       <WorldMapDemo/>
       {/* <LogoCarouselBasic/> */}
       {/* <VideoShorts/> */}
+   <LatestNews/>
+   <JoinSection/>
       <Footer/>
     </div>
   )

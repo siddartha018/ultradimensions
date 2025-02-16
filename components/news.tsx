@@ -59,7 +59,7 @@ const LatestNews = () => {
       <div className="max-w-screen-2xl mx-auto px-4">
         <div className="flex justify-between items-center mb-8">
           <div className="flex items-center gap-2">
-            <span className="text-gray-600">[03]</span>
+            <span className="text-gray-600">[04]</span>
             <h2 className="text-l font-medium">ONGOING PROJECTS</h2>
             <div className="w-8 h-0.5 bg-black ml-2"></div>
           </div>
